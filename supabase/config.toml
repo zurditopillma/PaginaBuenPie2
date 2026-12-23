@@ -1,0 +1,4 @@
+#+ These tables are pre-populated for existing Bolt functions; new functions must be added here.
+
+[functions.sportsdb]
+verify_jwt = false
